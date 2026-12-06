@@ -1,10 +1,28 @@
 {
   "version": "2026.2.01",
-  "updated": "2026-11-10 21:03:55",
+  "updated": "2026-12-06 10:38:06",
   "base_token": "WOfmburXZa6uaDsoYfUcx4Sanud",
   "table_id": "tblgKqthFFXjGRwG",
-  "total": 52,
+  "total": 53,
   "records": [
+    {
+      "record_id": "reczz28i6K28wCDI",
+      "student": "Cici",
+      "subject": "數學",
+      "grade": "小四",
+      "score": 69.0,
+      "date": "2026-12-06",
+      "source": "第三方",
+      "paper_type": "考試卷",
+      "review_points": "乘除法直式穩定性、倍數與因數判斷、四邊形特性辨析、應用題餘數進一",
+      "mistakes": "計算／選擇錯誤：Q1 79×54 誤算4616（應4266）；Q2 81×121 誤算7701（應9801）；Q4 729÷27 誤寫24…21（應27，整除）；Q5 除法直式填數最後餘數填8（應6）；Q6 4×6×25 誤選C 120×6（應D 100×6=600）；Q7 150以內19的倍數誤答6個（應7個：19,38,57,76,95,114,133）；Q14 無括號計算機按鍵方法寫錯；Q16 因數個數誤選C 60（應B 49，因數1,7,49）；Q21 餘數最大誤選B 294÷31（應C 341÷43，餘40最大）；Q32 正方形池游2圈誤選B 130m（應D 520m）；Q37 四邊相等且無直角的四邊形誤填梯形（應菱形）；Q38 平行四邊形誤勾「四角相等」（平行四邊形只有對角相等）。",
+      "focus_points": "兩位數乘法直式進位與多位數乘法；整除與帶餘除法直式；倍數、因數、公倍數、公因數的概念與個數判斷；無括號算式的計算順序與計算機按鍵操作；四邊形特性辨析；應用題審題（餘數加一、包數進一、足夠與否）。幾何周界與圖形拼剪部分尚未教，空白題不扣分，待教授後再覆檢。",
+      "paper_url": "https://my.feishu.cn/file/DIaGbRcCboD68XxyIatcjXsenle",
+      "paper_text": "Cici P4 數學 總結性評估（練習1-17）.pdf",
+      "graded_url": "https://my.feishu.cn/file/DIaGbRcCboD68XxyIatcjXsenle",
+      "graded_text": "Cici P4 數學 總結性評估（練習1-17）.pdf",
+      "materials": []
+    },
     {
       "record_id": "reczz28X3VRVu0is",
       "student": "Cici",
