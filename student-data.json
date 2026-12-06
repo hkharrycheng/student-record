@@ -1,9 +1,9 @@
 {
-  "version": "2026.2.04",
-  "updated": "2026-12-06 14:01:10",
+  "version": "2026.2.05",
+  "updated": "2026-12-06 16:59:51",
   "base_token": "WOfmburXZa6uaDsoYfUcx4Sanud",
   "table_id": "tblgKqthFFXjGRwG",
-  "total": 54,
+  "total": 55,
   "records": [
     {
       "record_id": "reczz28i6K28wCDI",
@@ -39,6 +39,24 @@
       "paper_text": "Cici 英文 2026-12-06 paper.pdf",
       "graded_url": "https://onedrive.live.com?cid=88337C212D561827&id=88337C212D561827!sba2d261f62c8455d894f6a88bc1d3f76",
       "graded_text": "Cici 英文 2026-12-06 graded.pdf",
+      "materials": []
+    },
+    {
+      "record_id": "reczz28iCp92ttpe",
+      "student": "Cici",
+      "subject": "數學",
+      "grade": "小四",
+      "score": 77.0,
+      "date": "2026-12-06",
+      "source": "第三方",
+      "paper_type": "練習",
+      "review_points": "LCM/HCF 計算；整除判斷；多位數乘法與帶餘除法直式；四邊形特性辨析；應用題餘數取捨（去尾法／進一法）。",
+      "mistakes": "計算／選擇錯誤：Q6 24與84 的 LCM 誤答112（應168）、HCF 誤答8（應12）；Q12 計算機記憶體保存應按 M+，誤選 MR；Q13 能被2整除的數混入205（偶數應250、502、520）；Q17 364×23 直式誤算9372（應8372）；Q22 512×33 誤算16866（應16896）；Q24 63÷21 誤寫63（應3）；Q31 四邊形分類誤判：①直角多選F、②四邊相等無直角多選C、③只一組平行漏F、④兩對平行無直角漏C；Q49 636÷52=12…12，包裝盒數應取12個（餘數不足一個包裝，去尾法），誤寫13個。",
+      "focus_points": "幾何周界計算與圖形拼剪（Q38–46、Q50、Q51 尚未做，空白題不扣分，待教授後再覆檢）；倍數因數與四邊形概念需反覆鞏固。",
+      "paper_url": "https://onedrive.live.com?cid=88337C212D561827&id=88337C212D561827!s7837fcac0b3f4ec9862862ad85c53823",
+      "paper_text": "Cici 數學 2026-12-06 paper.pdf",
+      "graded_url": "https://onedrive.live.com?cid=88337C212D561827&id=88337C212D561827!sc48b3adae68e4104b353581a1ba31cf8",
+      "graded_text": "Cici 數學 2026-12-06 graded.pdf",
       "materials": []
     },
     {
