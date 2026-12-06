@@ -1,9 +1,9 @@
 {
-  "version": "2026.2.03",
-  "updated": "2026-12-06 12:38:20",
+  "version": "2026.2.04",
+  "updated": "2026-12-06 14:01:10",
   "base_token": "WOfmburXZa6uaDsoYfUcx4Sanud",
   "table_id": "tblgKqthFFXjGRwG",
-  "total": 53,
+  "total": 54,
   "records": [
     {
       "record_id": "reczz28i6K28wCDI",
@@ -21,6 +21,24 @@
       "paper_text": "Cici 數學 2026-12-06 paper.pdf",
       "graded_url": "https://onedrive.live.com?cid=88337C212D561827&id=88337C212D561827!sa166ff3904cd48c2981f851e34d548d9",
       "graded_text": "Cici 數學 2026-12-06 graded.pdf",
+      "materials": []
+    },
+    {
+      "record_id": "reczz28i9mUDb9da",
+      "student": "Cici",
+      "subject": "英文",
+      "grade": "小四",
+      "score": 85.0,
+      "date": "2026-12-06",
+      "source": "第三方",
+      "paper_type": "練習",
+      "review_points": "動詞形式（like doing／want to do／can do／go doing）；頻度副詞含義與搭配；形容詞比較級／最高級構成（-er/-est、more/most、不規則 bad-worse-worst）；比較句 than 前後對象一致；量詞搭配與可數名詞複數；句子錯誤辨析。",
+      "mistakes": "①動詞形式：want 後漏 to（p1 A(2) 應 to go；p3 B(3) 應 to chat、B(5) 應 to drink；p5 F(4) 應 to eat）；can 後誤用 going（p3 B(6) 應 ice-skate）；good at 後應 V-ing（p5 F(9) 應 doing）。②頻度副詞：p5 F(2) 副詞組別選錯（應 often）。③比較級／最高級：large 比較級誤寫 large（應 larger）；heavy 比較級誤寫 heavi（應 heavier）；fat 最高級誤寫 fatest（應 fattest）；p7 E2(3) 最高級漏 the（應 the hardest）；p9 B(2) 最高級漏 humorous（應 most humorous）；p12 G(4) 應最高級 most expensive 誤用 more expensive。④比較句對象：p7 F(2) than 後對象寫錯（應 the towel）。⑤量詞與複數：p11 C(2) 應 bananas／two packets of biscuits；C(4) 應 grapes／a box of chocolates。⑥辨錯題：p3 C(8) go travel 誤判正確（應 go travelling）；p10 F(4) patienter 誤判正確（應 more patient）。",
+      "focus_points": "want to-inf 與 like V-ing／can V／go V-ing 的規則辨析；-er/-est 與 more/most 選用；最高級加 the；量詞搭配（a bunch/box/packet/jar/bottle/carton/bar/tin/can of）；可數名詞複數規則。",
+      "paper_url": "https://onedrive.live.com?cid=88337C212D561827&id=88337C212D561827!sd23e55dd80444017b99682fb45420174",
+      "paper_text": "Cici 英文 2026-12-06 paper.pdf",
+      "graded_url": "https://onedrive.live.com?cid=88337C212D561827&id=88337C212D561827!sba2d261f62c8455d894f6a88bc1d3f76",
+      "graded_text": "Cici 英文 2026-12-06 graded.pdf",
       "materials": []
     },
     {
