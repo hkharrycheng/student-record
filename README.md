@@ -68,7 +68,7 @@ HTML 動態讀取 JSON
 
 ```json
 {
-  "version": "2026.2.02",
+  "version": "2026.2.03",
   "updated": "2026-12-06 11:37:59",
   "total": 53,
   "records": [
@@ -125,6 +125,7 @@ HTML 動態讀取 JSON
 | v1.04 | 2026-11-10 | 改三 TAB 結構：學生圖庫（頭像＋最新分科成績）、成績記錄、統計圖表；圖表點擊跳轉記錄並帶篩選；TAB 改遊戲風格、固定底部拍齊導航列；記錄列表每頁 10 行分頁 |
 | v1.05 | 2026-11-10 | 圖庫成績卡／錯誤重點可點擊跳轉記錄並篩選該生該科；統計 TAB 新增重置篩選按鈕；圖表點擊鑽取時清除其他維度篩選 |
 | v2026.2.02 | 2026-12-06 | 試卷 PDF 由飛書雲盤遷移到 OneDrive（Mock Exam and Test / School Test & Exams Records / Additional Exercise）；Bitable「試卷 URL」「批改試卷 URL」改用 OneDrive webUrl；total 53 |
+| v2026.2.03 | 2026-12-06 | 修正遷移檔歸檔資料夾（通用 Px → `<學生> P<年級>`）；Pearson Longman Level-up 英文卷出處由青松更正為第三方，落 Mock 小四；JSON 重建並同步 |
 
 ## 相關連結
 
