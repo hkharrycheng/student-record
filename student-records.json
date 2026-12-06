@@ -1,6 +1,6 @@
 {
-  "version": "2026.2.02",
-  "updated": "2026-12-06 11:37:59",
+  "version": "2026.2.03",
+  "updated": "2026-12-06 12:38:20",
   "base_token": "WOfmburXZa6uaDsoYfUcx4Sanud",
   "table_id": "tblgKqthFFXjGRwG",
   "total": 53,
@@ -336,7 +336,7 @@
       "grade": "小四",
       "score": 73.0,
       "date": "2026-10-18",
-      "source": "青松侯寶垣小學",
+      "source": "第三方",
       "paper_type": "考試卷",
       "review_points": "動詞正確形式（現在進行式is doing、過去式、want to-inf）；頻率副詞（always/often/sometimes/never）；形容詞比較級/最高級；閱讀理解細讀細節；寫作句子文法與拼寫",
       "mistakes": "①拼寫：ice-skating誤寫ice-aktting、paid誤寫paied、favourite誤寫favourie、badminton誤寫badmintor；②文法：want buy漏to（應to buy）、talks應為is talking現在進行式、there is a competition誤改正were（應was）、Ethan always get應gets、all subject應subjects；③頻率副詞：(3) soldom選錯（應never，因電視欄全部X）；④閱讀G：Q2 Jade Smith來港主因誤選A（應D book fair演講）、Q3兩活動共通點誤選A；⑤閱讀H：Q1信中未提及families誤選A、Q5 'dash'詞義誤選A（應leave quickly）、Q4 'that'指代誤選、Q6 true statement誤選B",
