@@ -68,9 +68,9 @@ HTML 動態讀取 JSON
 
 ```json
 {
-  "version": "2026.2.01",
-  "updated": "2026-11-10 20:30:00",
-  "total": 52,
+  "version": "2026.2.02",
+  "updated": "2026-12-06 11:37:59",
+  "total": 53,
   "records": [
     {
       "record_id": "reczz28...",
@@ -124,10 +124,11 @@ HTML 動態讀取 JSON
 | v1.03 | 2026-11-10 | 移除密碼登入保護與登出按鈕，打開頁面直接顯示記錄 |
 | v1.04 | 2026-11-10 | 改三 TAB 結構：學生圖庫（頭像＋最新分科成績）、成績記錄、統計圖表；圖表點擊跳轉記錄並帶篩選；TAB 改遊戲風格、固定底部拍齊導航列；記錄列表每頁 10 行分頁 |
 | v1.05 | 2026-11-10 | 圖庫成績卡／錯誤重點可點擊跳轉記錄並篩選該生該科；統計 TAB 新增重置篩選按鈕；圖表點擊鑽取時清除其他維度篩選 |
+| v2026.2.02 | 2026-12-06 | 試卷 PDF 由飛書雲盤遷移到 OneDrive（Mock Exam and Test / School Test & Exams Records / Additional Exercise）；Bitable「試卷 URL」「批改試卷 URL」改用 OneDrive webUrl；total 53 |
 
 ## 相關連結
 
 - [HIS Tools 主頁](https://hkharrycheng.github.io/his-tools/)
 - [學生成績記錄](https://hkharrycheng.github.io/student-record/)
-- [飛書多維表格](https://www.doubao.com/base/NdzFboXjTajV9Zsd4Fxcdhn0nHF)
+- [飛書多維表格](https://www.doubao.com/base/WOfmburXZa6uaDsoYfUcx4Sanud)
 - [GitHub Repository](https://github.com/hkharrycheng/student-record)
